@@ -1,125 +1,125 @@
 {
-  "updated_at": "2026-12-05T02:46:38.305376+00:00",
+  "updated_at": "2026-12-06T02:04:16.895810+00:00",
   "articles": [
     {
-      "title": "PS5『マーベル ウルヴァリン』無料大型アプデ発表、いきなり配信開始。“ボスラッシュ”追加、バトル向け新テクニックも登場で戦闘要素ががっつり強化",
-      "summary": "Insomniac Gamesは12月5日、『Marvel’s Wolverine』にてアップデート1.003.000を配信した。新ナイトメアトライアルなどが追加されている。",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482968/",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482968-header.jpg",
-      "published": "2026-12-05T02:21:30+00:00",
+      "title": "ジェンセン Huangは「私は知らない」と述べた、「私は思い出しません」閉鎖ドアの証言の間に260回の合計",
+      "summary": "それは138回、彼は何かを知らないと122彼はリコールしなかった。",
+      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "image": "https://cdn.mos.cms.futurecdn.net/sqLSZ3egnaCfSorGaSNRQH-1920-80.jpg",
+      "published": "2026-12-06T00:14:51+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony"
+    },
+    {
+      "title": "Thief: Tarnished Mirrorの共同ディレクターは、シリーズを続けて「特権的な言葉は記述できません」と言っています",
+      "summary": "「いつまでも、自分の好きなゲームに、正式な能力を身につけていきたい」",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "image": "https://cdn.mos.cms.futurecdn.net/eZhzZ6cdkNbbu4wEmkrJrP-1920-80.png",
+      "published": "2026-12-05T21:02:14+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'"
+    },
+    {
+      "title": "Thief Remasteredは外科QoLの変更を最も論争レベルにしましたが、devsは「レイアウトの変更はラインを渡しました」考えました",
+      "summary": "タッチの最も軽い。",
+      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "image": "https://cdn.mos.cms.futurecdn.net/25r6uBnKjH5EF2v5CMgju4-1920-80.jpg",
+      "published": "2026-12-05T20:46:28+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'"
+    },
+    {
+      "title": "WoW: フォーエバーの職業オーバーホールは、それが約束される前に多くの世話を必要とします",
+      "summary": "未完成のレシピ。",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+      "image": "https://cdn.mos.cms.futurecdn.net/XAxxN7NsBmLVdsWmZxZ3iG-1920-80.png",
+      "published": "2026-12-05T18:00:00+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised"
+    },
+    {
+      "title": "Deus Ex: 目に見えない戦争のdevsは、「巨大なレベル」を犠牲にしなければならなかったのは、限られたコンソールテックがどのようにしたかを現実化したときに最初のゲームのような",
+      "summary": "これは、アレクサンドリアの図書館の燃えているようなものです。",
+      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+      "image": "https://cdn.mos.cms.futurecdn.net/BL7vZy2jjQ5UnSoyYyVnX3-1920-80.jpg",
+      "published": "2026-12-05T18:00:00+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was"
+    },
+    {
+      "title": "小さなグラデインスパイアされた居心地の良い建物ゲームは、今年のハンサムスナックで判断する上昇にあります",
+      "summary": "来年は、私の居心地の良いゲームビンゴカードに行きます。",
+      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+      "image": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc-1920-80.jpg",
+      "published": "2026-12-05T17:35:00+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack"
+    },
+    {
+      "title": "Dan HouserがGTA 6にどのように取り組んでいるのですか? アメリカン・カッパーは、可能な回答を提供",
+      "summary": "リードライターは、パンデミックの直前にロックスターを残したが、彼の感性は彼の漫画に住んでいます。",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+      "image": "https://cdn.mos.cms.futurecdn.net/YNPRcJjrDG3mhoncdWFeMf-1920-80.jpg",
+      "published": "2026-12-05T17:00:00+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer"
+    },
+    {
+      "title": "偉大なRPGの議論:私たちは、ブートRPGでクラフトを与える必要がありますか?",
+      "summary": "または、冒険の重要な部分を+1ロングソード作成していますか?",
+      "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
+      "image": "https://cdn.mos.cms.futurecdn.net/w5nsTFZBfZEpoNe7zsVR4N-1920-80.jpg",
+      "published": "2026-12-05T16:00:00+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "The great RPG debate: Should we give crafting in RPGs the boot?"
+    },
+    {
+      "title": "グリッドのためのパワーレンジャー格闘ゲームバトルは、Steamから引き出されます, オンラインサービスは、今月後に終了します",
+      "summary": "オフラインモードはまだnWayの戦闘機を所有している人のために再生可能です。",
+      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
+      "published": "2026-12-05T15:36:54+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
+    },
+    {
+      "title": "Nightdive Studiosは、Thiefの最高のMODを優れたリマスターに統合させたいと思っていましたが、Silent Hillのサウンドエフェクトによって停止されました。",
+      "summary": "「次の質問は、よく、何か新しいものを作ることに近づくことができましたか?」",
+      "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+      "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
+      "published": "2026-12-05T13:53:04+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'"
+    },
+    {
+      "title": "Crusader Kings 3のゲームディレクターは、最新のDLCを書く際にAIを使用することを認めていますが、より大きな問題は、誰が結果を確認させなかったと主張しています。 「イベントの部分は、当社の品質基準の下で著しく書かれています」",
+      "summary": "「私の個人的な好みは、AIがいかに聞こえるかに非常に近いです。」",
+      "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
+      "published": "2026-12-05T12:39:45+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
+    },
+    {
+      "title": "注目の探偵オープンワールド『白銀の城』、限定ガチャの“天井”は100回。「コナン・ドイル財団」とのコラボなどいろいろ発表された、リリース直前特別番組まとめ",
+      "summary": "Elementaは12月5日、『白銀の城』のリリース直前特別番組を配信した。さまざまな新情報が明かされている。",
+      "url": "https://automaton-media.com/articles/newsjp/20261205-483021/",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-483021-header.jpg",
+      "published": "2026-12-05T12:30:08+00:00",
       "source": "AUTOMATON",
       "category": "JAPAN",
-      "title_original": "PS5『マーベル ウルヴァリン』無料大型アプデ発表、いきなり配信開始。“ボスラッシュ”追加、バトル向け新テクニックも登場で戦闘要素ががっつり強化"
-    },
-    {
-      "title": "『PUBG』生みの親によるゲーム開発スタジオ、すでに破産していた。『Prologue: Go Wayback!』無料化、レイオフまでするも実らず",
-      "summary": "PLAYERUNKNOWN Productionsについて、8月18日にすでに破産宣告がおこなわれていたという。",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482959/",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482959-header.jpg",
-      "published": "2026-12-05T01:34:44+00:00",
-      "source": "AUTOMATON",
-      "category": "JAPAN",
-      "title_original": "『PUBG』生みの親によるゲーム開発スタジオ、すでに破産していた。『Prologue: Go Wayback!』無料化、レイオフまでするも実らず"
-    },
-    {
-      "title": "ゲーフ・ケグリーリー氏は、ゲーム・アワードで新しい技術「あなたの未来を文字通り変える」が発表されます。",
-      "summary": "「ソウル」というものは、新しい軌跡に命のすべてを置きます。",
-      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-      "image": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg",
-      "published": "2026-12-05T00:41:02+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley"
-    },
-    {
-      "title": "TwitchのCEOが、過去4年間にMAGA整列政治家とPACsに$ 160,000以上寄付",
-      "summary": "スティーブン・ギレットは1月に2回以上服用しており、一部のユーザーは、会社がどこに向いているかについて懸念しています。",
-      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-      "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
-      "published": "2026-12-04T23:38:18+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years"
-    },
-    {
-      "title": "PUBG作成者のスタジオは、8月の破産と中止作業のために静かに提出しました",
-      "summary": "政府のファイリングは、2025年初頭から、プレイヤーの未知の生産が新しい金融の支持者を探していると述べていますが、空に現れました。",
-      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-      "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg",
-      "published": "2026-12-04T22:13:26+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August"
-    },
-    {
-      "title": "DarktideのデザインディレクターがMeltagunを追加することに「本当に怖かった」としましたが、今では「今までにしてきた有利な武器」です。",
-      "summary": "「本当に良いメルタガンを作るために多くの責任があります。」",
-      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-      "image": "https://cdn.mos.cms.futurecdn.net/yAir7voj7MvYfVSoJ4MEHS-1920-80.png",
-      "published": "2026-12-04T19:00:00+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'"
-    },
-    {
-      "title": "Darktideのバトルクラスの新しいシスターは、チームメイトをホイップして戦闘を困難にすることができます。「これは、テーブルトップゲームからまっすぐに持ち上げられます」",
-      "summary": "「ネラル・ホイップの味方は優しく励まされます」",
-      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-      "image": "https://cdn.mos.cms.futurecdn.net/tDY8SBMRtGvceFA5BtSCJR-1920-80.jpg",
-      "published": "2026-12-04T19:00:00+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'"
-    },
-    {
-      "title": "ノースショアは、19世紀のカナダの冬のゴシックホラーと子供の頃の不思議をブレンドする「スケート探査ゲーム」です",
-      "summary": "ドボルバー・ダイレクト2026のショーケースで明らかにされたノース・ショアは、美しい、不思議、そして危険に満ちた世界とスケート・メカニックスを約束します。",
-      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-      "image": "https://cdn.mos.cms.futurecdn.net/G5YGr9GNXFufSAngkHiC3i-1920-80.jpg",
-      "published": "2026-12-04T18:34:37+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters"
-    },
-    {
-      "title": "『マインクラフト』冬アプデ「ディープ・フリーズ」12月9日配信決定。つららにクレバス、「氷の洞窟」は頭上も足元も油断禁物",
-      "summary": "Mojang Studiosは12月5日、『Minecraft』Java版およびBedrock版に向けて、ゲームドロップ「ディープ・フリーズ」を日本時間12月9日に配信すると発表した。",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482946/",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482946-header.jpg",
-      "published": "2026-12-04T18:34:17+00:00",
-      "source": "AUTOMATON",
-      "category": "JAPAN",
-      "title_original": "『マインクラフト』冬アプデ「ディープ・フリーズ」12月9日配信決定。つららにクレバス、「氷の洞窟」は頭上も足元も油断禁物"
-    },
-    {
-      "title": "戦争4の夜明けは、私はテロボードゲームルートとして開発としてWarhammer 40Kゲームのためにハンカリングしています",
-      "summary": "ワーハンマー40,000:戦争4の夜明けは、その4つの主要な事実が少なくとも1つに感心する時 - それぞれの側面の気質な技術と悪性のある文化的ダイナミクスが4つの異なるゲームの感触を生み出します。 これらすべての偏心がフレーバーテキストに縮小され、進行はブレードと弾丸のボグ標準交換に下がるとき、私はゲームが少なくとも面白い見つけます。 言い換えれば一番好きで",
-      "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
-      "image": "https://assetsio.gnwcdn.com/dow-4-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "published": "2026-12-04T18:00:00+00:00",
-      "source": "Rock Paper Shotgun",
-      "category": "PC GAMING",
-      "title_original": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root"
-    },
-    {
-      "title": "TriggerKeyは、機械的なキーボードをより速くするための奇妙なまだ元の方法です",
-      "summary": "機械的なキーボードの調節可能な作動...",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-      "image": "https://cdn.mos.cms.futurecdn.net/LN8CSseFEMbGk36HSjffdK-1920-80.jpg",
-      "published": "2026-12-04T17:29:48+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "TriggerKey is an odd yet original way to make your mechanical keyboard faster"
-    },
-    {
-      "title": "Windows 98の火星を形造るこのゲームは、他に何もないような私のリザード脳を喜ばせる",
-      "summary": "地球の事。 クリックする新しい惑星が必要です。",
-      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
-      "image": "https://cdn.mos.cms.futurecdn.net/kcwM52e9JopSLLyZqNffw6-1920-80.jpg",
-      "published": "2026-12-04T17:22:08+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else"
+      "title_original": "注目の探偵オープンワールド『白銀の城』、限定ガチャの“天井”は100回。「コナン・ドイル財団」とのコラボなどいろいろ発表された、リリース直前特別番組まとめ"
     }
   ]
 }
