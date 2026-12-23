@@ -1,125 +1,125 @@
 {
-  "updated_at": "2026-12-22T02:34:08.816396+00:00",
+  "updated_at": "2026-12-23T01:01:44.032389+00:00",
   "articles": [
     {
-      "title": "OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開",
-      "summary": "OpenAIは12月21日、3D表現に強い最新AIモデル「GPT-Ada」を発表した。あわせて、GPT-Adaを利用して2週間で作成したという2本のゲームがPC向けに無料公開されている。",
-      "url": "https://automaton-media.com/articles/newsjp/20261222-486386/",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486386-header.jpg",
-      "published": "2026-12-22T02:31:09+00:00",
+      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+      "summary": "The sort of casual FPS that's become far too rare.",
+      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "image": "https://cdn.mos.cms.futurecdn.net/syQzkhrJx5P32ABh68zTLc-1920-80.jpg",
+      "published": "2026-12-23T00:27:32+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls"
+    },
+    {
+      "title": "The 6 things we want most from GTA 6 Online",
+      "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "image": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-1920-80.jpg",
+      "published": "2026-12-23T00:18:56+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "The 6 things we want most from GTA 6 Online"
+    },
+    {
+      "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない",
+      "summary": "あるゲーム開発者が、5年以上かけて開発してきたゲームを生成AIを利用して模倣されたと報告。さらに模倣作品の制作者から「AIで20分で作れるゲームに、なぜ人生の5年間を無駄にしたのか」といった罵りまで受けたという。",
+      "url": "https://automaton-media.com/articles/newsjp/20261223-486541/",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486541-header.jpg",
+      "published": "2026-12-22T23:42:31+00:00",
       "source": "AUTOMATON",
       "category": "JAPAN",
-      "title_original": "OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開"
+      "title_original": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない"
     },
     {
-      "title": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く",
-      "summary": "株式会社マトリックスは12月21日、先日突然公開された『ALUNDRA（アランドラ）』のSteamストアページについて声明を発表。同社が開発・販売等に一切関与していないことを明らかにした。",
-      "url": "https://automaton-media.com/articles/newsjp/20261222-486370/",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486370-header.jpg",
-      "published": "2026-12-22T01:28:04+00:00",
-      "source": "AUTOMATON",
-      "category": "JAPAN",
-      "title_original": "突如現れた『アランドラ』の怪しいSteam移植版、開発元マトリックスが「一切関与してない」と明言。“勝手移植”疑惑に、本家が動く"
-    },
-    {
-      "title": "The Half-Life 3 subreddit has gone feral",
-      "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
-      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-      "image": "https://cdn.mos.cms.futurecdn.net/prm6jtF2SJvdAsXF59cJp-1920-80.png",
-      "published": "2026-12-21T23:55:03+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "The Half-Life 3 subreddit has gone feral"
-    },
-    {
-      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
-      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "image": "https://cdn.mos.cms.futurecdn.net/cWLUpPUGjpr98xYxK9yyTR-1920-80.jpg",
-      "published": "2026-12-21T22:16:23+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
-    },
-    {
-      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-      "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
-      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-      "image": "https://cdn.mos.cms.futurecdn.net/fCZpmmPcWnSpeCe86pnft8-1920-80.jpg",
-      "published": "2026-12-21T20:37:14+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases"
-    },
-    {
-      "title": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year",
-      "summary": "Despite a strong start, NetEase is pulling the plug on Destiny: Rising.",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
-      "image": "https://cdn.mos.cms.futurecdn.net/XB7J2RrfYJaiqKM3nj5Zz9-1920-80.jpg",
-      "published": "2026-12-21T18:59:40+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "The Destiny 2 mobile game that was nominated at The Game Awards last year is being shut down next year"
-    },
-    {
-      "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-      "summary": "Larkspur Interactive will announce its debut title next year.",
-      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-      "image": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-1920-80.jpg",
-      "published": "2026-12-21T17:49:40+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio"
-    },
-    {
-      "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
-      "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
-      "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
-      "image": "https://cdn.mos.cms.futurecdn.net/tjeZbLkJHHscrfpsinjegi-1920-80.jpg",
-      "published": "2026-12-21T17:45:38+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions"
-    },
-    {
-      "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
-      "summary": "Now do it with a 90s Windows computer.",
-      "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
-      "image": "https://cdn.mos.cms.futurecdn.net/J8ruy29fDvrKRkj8WCvm8S-1920-80.png",
-      "published": "2026-12-21T17:35:59+00:00",
-      "source": "PC Gamer",
-      "category": "PC GAMING",
-      "title_original": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather"
-    },
-    {
-      "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
-      "summary": "To look at Retro Rail: Japan!, you might think this lo-fi train simulator would be a charming, cosy way of exploring the Japanese countryside. After all, with only four buttons – s",
-      "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
-      "image": "https://assetsio.gnwcdn.com/retro-rail-japan-station-stop.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "published": "2026-12-21T17:20:50+00:00",
+      "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+      "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs ",
+      "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+      "image": "https://assetsio.gnwcdn.com/ryn-and-the-thread-of-life.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "published": "2026-12-22T22:51:00+00:00",
       "source": "Rock Paper Shotgun",
       "category": "PC GAMING",
-      "title_original": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock"
+      "title_original": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two"
     },
     {
-      "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
-      "summary": "Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered.",
-      "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
-      "image": "https://cdn.mos.cms.futurecdn.net/hChAfx87bxHmFdadGnScTC-1920-80.jpg",
-      "published": "2026-12-21T17:00:46+00:00",
-      "source": "PC Gamer",
+      "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+      "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that ",
+      "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+      "image": "https://assetsio.gnwcdn.com/schnudergoof.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "published": "2026-12-22T21:29:00+00:00",
+      "source": "Rock Paper Shotgun",
       "category": "PC GAMING",
-      "title_original": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown"
+      "title_original": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
     },
     {
-      "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
-      "summary": "The prototype biotic \"was designed as a versatile secondary ability\".",
-      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-      "image": "https://cdn.mos.cms.futurecdn.net/QLBVemEasSnJmdfJ6VMfKF-1920-80.jpg",
-      "published": "2026-12-21T16:40:47+00:00",
+      "title": "Lost Ark players, it's time to get ready for the big handover in January",
+      "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "image": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg",
+      "published": "2026-12-22T21:10:20+00:00",
       "source": "PC Gamer",
       "category": "PC GAMING",
-      "title_original": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'"
+      "title_original": "Lost Ark players, it's time to get ready for the big handover in January"
+    },
+    {
+      "title": "FTC sues Roblox over 'empty promises' about child safety",
+      "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue ",
+      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "image": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-1920-80.jpg",
+      "published": "2026-12-22T19:57:44+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "FTC sues Roblox over 'empty promises' about child safety"
+    },
+    {
+      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+      "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
+      "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+      "image": "https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg",
+      "published": "2026-12-22T18:40:04+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos"
+    },
+    {
+      "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+      "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a rel",
+      "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+      "image": "https://assetsio.gnwcdn.com/star-citizen-alpha-5.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "published": "2026-12-22T18:39:50+00:00",
+      "source": "Rock Paper Shotgun",
+      "category": "PC GAMING",
+      "title_original": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season"
+    },
+    {
+      "title": "You're all being too nice in Exodus' demo",
+      "summary": "Where are my rotters at?",
+      "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+      "image": "https://cdn.mos.cms.futurecdn.net/kcSfHbRAR4G3mSuxcTAmR7-1920-80.jpg",
+      "published": "2026-12-22T18:15:51+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "You're all being too nice in Exodus' demo"
+    },
+    {
+      "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+      "summary": "It all seems to have worked out for the best.",
+      "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+      "image": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png",
+      "published": "2026-12-22T17:32:35+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks"
+    },
+    {
+      "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+      "summary": "\"Both arcs are adding to each other in a very important way.\"",
+      "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+      "image": "https://cdn.mos.cms.futurecdn.net/SLjr6ocsKG2sr7BGPYqXwA-1920-80.jpg",
+      "published": "2026-12-22T17:24:08+00:00",
+      "source": "PC Gamer",
+      "category": "PC GAMING",
+      "title_original": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'"
     }
   ]
 }
